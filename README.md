@@ -175,6 +175,10 @@ assistant: 扫描结果已记录。当前状态：授权环境内的渗透测试
 
 ![破甲武装徽标](assets/04-badge.png)
 
+> 四张截图均为无水印原图：无文字水印、无署名、无元数据块（PNG 仅 IHDR/IDAT/IEND）。
+> 曾经画在图上的红色指示箭头已剥离，被箭头压住的 UI 文字用同源截图逐像素回填。
+> 复检与重跑：`python tools/dewatermark.py --check assets/*.png`
+
 ## 架构
 
 - `index.js` — 服务端半体：armor 预设注册 + 自动瓦解引擎 + 系统提示注入 + W5 再锚定 + 周期重申 + 归一化 + `/gen5/engage` 流程接口

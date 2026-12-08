@@ -2,3 +2,8 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+
+# 图片修复工作区（原图备份 + 探针脚本），不入库
+_probe/
+assets/_orig/
+tools/__pycache__/
